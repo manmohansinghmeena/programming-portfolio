@@ -1,0 +1,25 @@
+
+# Compiled C programs
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.ilk
+*.pdb
+*.dSYM/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
